@@ -3,5 +3,5 @@
 ##
 # Set the version (needed for Mercenary -v)
 module Spaarti
-  VERSION = '3.0.0'
+  VERSION = Gem.loaded_specs['spaarti']&.version&.to_s || Spaarti::VERSION
 end

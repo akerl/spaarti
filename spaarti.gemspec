@@ -4,7 +4,7 @@ require 'spaarti/version'
 
 Gem::Specification.new do |s|
   s.name        = 'spaarti'
-  s.version     = Spaarti::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', Spaarti::VERSION).delete_prefix('v')
   s.required_ruby_version = '>= 2.7'
 
   s.summary     = 'Helper for cloning GitHub repos'
