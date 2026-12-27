@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
   s.executables = ['spaarti']
 
   s.add_dependency 'cymbal', '~> 2.0.0'
-  s.add_dependency 'mercenary', '~> 0.3.4'
+  s.add_dependency 'mercenary', '>= 0.3.4', '< 0.5.0'
   s.add_dependency 'octoauth', '~> 2.0.3'
   s.add_dependency 'octokit', '~> 10.0.0'
 
